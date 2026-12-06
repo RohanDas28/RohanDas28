@@ -1,12 +1,12 @@
 {
   "username": "RohanDas28",
-  "generated_at": "2026-12-05T15:44:55Z",
+  "generated_at": "2026-12-06T15:46:30Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 1803,
-  "active_days": 357,
+  "total_contributions": 1784,
+  "active_days": 350,
   "avg_per_active_day": 5.1,
   "current_streak": {
     "length": 67,
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 2
-    },
-    {
       "month": "2025-12",
-      "total": 89
+      "total": 71
     },
     {
       "month": "2026-01",
@@ -77,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 13
+      "total": 14
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-01",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-02",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-03",
-      "count": 10,
-      "level": 3
-    },
-    {
-      "date": "2025-12-04",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 1,
-      "level": 1
-    },
     {
       "date": "2025-12-07",
       "count": 2,
@@ -1933,8 +1894,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 1,
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ]
 }
